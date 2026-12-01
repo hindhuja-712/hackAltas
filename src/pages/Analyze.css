@@ -1,0 +1,125 @@
+/* Analyze Page */
+.analyze-page {
+  padding-bottom: var(--sp-16);
+}
+
+.analyze-input-area {
+  margin-bottom: var(--sp-6);
+}
+
+.analyze-url-row {
+  display: flex;
+  gap: var(--sp-3);
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+/* Progress steps */
+.analyze-progress {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  margin-top: var(--sp-4);
+  padding: var(--sp-4);
+  background: var(--color-bg-2);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.progress-step {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  font-size: var(--text-sm);
+  color: var(--color-text-3);
+  transition: color var(--transition-fast);
+}
+
+.progress-step.done {
+  color: var(--color-text-2);
+}
+
+.progress-step.active {
+  color: var(--color-text);
+}
+
+.progress-step-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border-2);
+}
+
+/* Results */
+.analyze-results {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-6);
+}
+
+.repo-summary-card {}
+
+.repo-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--sp-4);
+  margin-bottom: var(--sp-4);
+}
+
+.detected-files {
+  margin-top: var(--sp-4);
+}
+
+/* Candidate tags */
+.candidate-tags {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.candidate-card {}
+
+.candidate-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: var(--sp-3) var(--sp-4);
+  cursor: pointer;
+  background: none;
+  border: none;
+  text-align: left;
+  color: var(--color-text);
+  transition: background var(--transition-fast);
+  gap: var(--sp-3);
+}
+
+.candidate-header:hover {
+  background: var(--color-surface-2);
+}
+
+.candidate-body {
+  padding: var(--sp-3) var(--sp-4) var(--sp-4);
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.analyze-production-note {
+  background: var(--color-bg-2);
+}
+
+.link-project-row {
+  background: var(--color-bg-2);
+}
+
+@media (max-width: 640px) {
+  .analyze-url-row {
+    flex-direction: column;
+  }
+
+  .analyze-url-row .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

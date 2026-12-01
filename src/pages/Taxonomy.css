@@ -1,0 +1,119 @@
+/* Taxonomy Page */
+.taxonomy-page { padding-bottom: var(--sp-16); }
+
+.taxonomy-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-4);
+  margin-bottom: var(--sp-6);
+}
+
+@media (max-width: 480px) {
+  .taxonomy-stats { grid-template-columns: 1fr; }
+}
+
+.taxonomy-search {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  margin-bottom: var(--sp-6);
+  flex-wrap: wrap;
+}
+
+/* Tree */
+.taxonomy-tree {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.layer-block { overflow: hidden; }
+
+.layer-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--sp-4) var(--sp-6);
+  cursor: pointer;
+  background: none;
+  border: none;
+  text-align: left;
+  color: var(--color-text);
+  transition: background var(--transition-fast);
+  gap: var(--sp-3);
+}
+
+.layer-header:hover { background: var(--color-surface-2); }
+
+.layer-badge {
+  display: inline-flex;
+  padding: 3px 10px;
+  background: var(--color-primary-muted);
+  color: var(--color-primary-text);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  border: 1px solid rgba(79,126,248,0.2);
+}
+
+.layer-body {
+  padding: 0 var(--sp-6) var(--sp-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-6);
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--sp-4);
+}
+
+.category-block {}
+
+.category-label {
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-3);
+  margin-bottom: var(--sp-3);
+  padding-bottom: var(--sp-2);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.tech-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.tech-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--radius-sm);
+  transition: background var(--transition-fast);
+}
+
+.tech-row:hover { background: var(--color-surface-2); }
+
+.tech-row-info {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  flex-wrap: wrap;
+}
+
+.tech-name {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  color: var(--color-text);
+}
+
+.tech-aliases {
+  font-size: var(--text-xs);
+  color: var(--color-text-3);
+  font-family: var(--font-mono);
+}
+
+.tech-row-meta { flex-shrink: 0; }
